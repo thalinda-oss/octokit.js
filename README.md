@@ -1,4 +1,5 @@
 # octokit.js
+<<<<<<< HEAD
 
 > The all-batteries-included GitHub SDK for Browsers, Node.js, and Deno.
 
@@ -975,3 +976,6 @@ The plan is to add an new `GET /api/github/oauth/octokit.js` route to the node m
 ## LICENSE
 
 [MIT](LICENSE)
+=======
+Verify 
+>>>>>>> a82eeee0354f4faf8935d2ee4672d147ae5013b0

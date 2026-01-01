@@ -1,4 +1,21 @@
+<<<<<<< HEAD
 coverage/
 node_modules/
 pkg/
 .idea/
+=======
+*.tar
+*.tar.*
+*.jar
+*.exe
+*.msi
+*.deb
+*.zip
+*.tgz
+*.log
+*.log.*
+*.sig
+
+pkg/
+src/
+>>>>>>> a82eeee0354f4faf8935d2ee4672d147ae5013b0
